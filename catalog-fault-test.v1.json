@@ -1,0 +1,1 @@
+[{"assets":[{"id":847394767,"name":"firmware.bin","size":1305488},{"id":847394925,"name":"manifest.sfm","size":603},{"id":847394899,"name":"manifest.sig","size":64}],"body":"G12 — тест автоматичного повернення до dev.95 після навмисної відмови dev.96 на T002.","draft":false,"id":472896135,"prerelease":true,"tag_name":"sfm-r96-test"}]
